@@ -1,0 +1,53 @@
+# Input, riferimenti operativi e risultati locali
+/data/
+/outputs/
+/reference_inputs/*
+/src/mosaico_sin/reference/*
+/configs/*.json
+!/configs/*.example.json
+
+# Archivi e file di dati salvati altrove
+*.[xX][lL][sS]*
+*.[cC][sS][vV]
+*.[tT][sS][vV]
+*.[kK][mM][lL]
+*.[kK][mM][zZ]
+*.[sS][hH][pP]
+*.[sS][hH][xX]
+*.[dD][bB][fF]
+*.[pP][rR][jJ]
+*.[cC][pP][gG]
+*.[sS][bB][nN]
+*.[sS][bB][xX]
+*.[gG][pP][kK][gG]
+*.[gG][eE][oO][jJ][sS][oO][nN]
+*.[qQ][mM][lL]
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+*.[7zZ][zZ]
+*.[rR][aA][rR]
+*.sqlite*
+*.log
+
+# Modello vuoto, tabelle di mapping e prospetti inclusi nel progetto
+!/reference_inputs/Modello_riepilogo_generale_sintetico.xlsx
+!/src/mosaico_sin/reference/mase_single.csv
+!/src/mosaico_sin/reference/mase_pairs.csv
+!/src/mosaico_sin/reference/reference_metadata.json
+!/docs/mappatura_codici/Tabella_coppie_MASE_MOSAICO.csv
+!/docs/mappatura_codici/Tabella_coppie_MASE_MOSAICO.pdf
+!/docs/mappatura_codici/Tabella_corrispondenze_singole_MASE_MOSAICO.pdf
+!/docs/mappatura_codici/Proposte_coppie_ITER_assenti.csv
+!/docs/mappatura_codici/Proposte_coppie_ITER_assenti.xlsx
+
+# Python, notebook e file locali
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+Thumbs.db

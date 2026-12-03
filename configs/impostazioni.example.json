@@ -1,0 +1,42 @@
+{
+  "policy": {
+    "validated_assumptions": {
+      "tipo_perim_amm": "Default convenzionale AMM da verificare per i propri input."
+    },
+    "validated_mapping_pairs": {},
+    "validated_reference_pairs": {},
+    "validated_geometry_ids": {},
+    "block_repaired_output": false,
+    "accept_generic_mapping": true,
+    "generic_mapping_requires_validation": false,
+    "allow_blank_pair_reference": false,
+    "coordinates_conventional_for_polygons": "NO",
+    "tipo_perimetrazione": "AMM",
+    "integer_template_area": "omit_use_vector",
+    "unsupported_output_crs": "fallback_auto_utm",
+    "require_dataset_date_for_ready": false,
+    "sin_defaults_require_validation": false
+  },
+  "template_defaults": {
+    "Sito orfano": "NO",
+    "Tipo corrente del procedimento": "Non noto-DLgs 152/06",
+    "Ruolo soggetto": "Non disponibile"
+  },
+  "template_defaults_notes": {
+    "Sito orfano": "Valore convenzionale configurato per l'esempio.",
+    "Tipo corrente del procedimento": "Valore convenzionale del template MOSAICO.",
+    "Ruolo soggetto": "Valore ammesso dalla lista del template."
+  },
+  "template": "reference_inputs/TemplateTrasmissioneDati_v5.4_SIN.xlsx",
+  "tabella_sin": "reference_inputs/Tabella_SIN_per_MOSAICO.xlsx",
+  "comuni": "data/comuni/Comuni.shp",
+  "legenda_pub_priv": {
+    "1": "PUBBL",
+    "2": "PRIVA"
+  },
+  "nota_legenda": "Verificare la legenda Pub Priv nella fonte prima di elaborare nuovi estratti.",
+  "comune_principale_multicomune": "dominant_overlap",
+  "comune_principale_soglia_pct": 80.0,
+  "comuni_copertura_minima_pct": 99.0,
+  "integrazioni_csv": null
+}

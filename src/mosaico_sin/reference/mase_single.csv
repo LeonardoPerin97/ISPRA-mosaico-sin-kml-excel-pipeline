@@ -1,0 +1,28 @@
+MASE_CODE;SCP_OPTIONS;SCC_OPTIONS;SC_OPTIONS;GENERIC_SCP;PROPOSED_SCP;PAGE;NOTE
+0;40;ATTES;INDAG;;;10;Area elencata senza poligono.
+1;40;ATTES;INDAG;;;10;Area non indagata.
+2;40;ATTES;INDAG;;;10;Area non indagata.
+3;50;ATTES|P_CON;INDAG|CMCSC;;;10;SCC e SC non univoci. Servono gli esiti degli accertamenti e la validazione del criterio.
+4;40|50|60;P_CON;CMCSC;;;10;SCP non univoco. Serve conoscere la fase raggiunta e validare il criterio di assegnazione.
+5;70;CONT;CMCSR;;;10;Progetto presentato e AdR approvata.
+51;70;CONT;CMCSR;;;10;Articolazione suolo del codice 5.
+52;70;CONT;CMCSR;;;10;Articolazione falda del codice 5.
+53;70;CONT;CMCSR;;;10;Articolazione entrambe le matrici del codice 5.
+6;80|90|100|110|120;CONT;CMCSR|CMCSC;120;;10;SCP generico 120. Il tipo di intervento consente di affinare SCP. Per SC serve sapere quale soglia è superata.
+61;80|90|100|110|120;CONT;CMCSR|CMCSC;120;;10;Articolazione del codice 6. SCP generico 120. Il tipo di intervento consente di affinare SCP. Per SC serve sapere quale soglia è superata.
+62;80|90|100|110|120;CONT;CMCSR|CMCSC;120;;10;Articolazione del codice 6. SCP generico 120. Il tipo di intervento consente di affinare SCP. Per SC serve sapere quale soglia è superata.
+63;80|90|100|110|120;CONT;CMCSR|CMCSC;120;;10;Articolazione del codice 6. SCP generico 120. Il tipo di intervento consente di affinare SCP. Per SC serve sapere quale soglia è superata.
+7;80|90|100|110|120;CONT;CMCSR|CMCSC;120;;10;SCP generico 120. Il tipo di intervento consente di affinare SCP. Per SC serve sapere quale soglia è superata.
+71;80|90|100|110|120;CONT;CMCSR|CMCSC;120;;10;Articolazione del codice 7. SCP generico 120. Il tipo di intervento consente di affinare SCP. Per SC serve sapere quale soglia è superata.
+72;80|90|100|110|120;CONT;CMCSR|CMCSC;120;;10;Articolazione del codice 7. SCP generico 120. Il tipo di intervento consente di affinare SCP. Per SC serve sapere quale soglia è superata.
+73;80|90|100|110|120;CONT;CMCSR|CMCSC;120;;10;Articolazione del codice 7. SCP generico 120. Il tipo di intervento consente di affinare SCP. Per SC serve sapere quale soglia è superata.
+200;;;;;;10;Procedimento antecedente al DM 471/1999. Nessuna voce MOSAICO specifica.
+300;200|210|220|230|240|250|260|270|280;N_CON;CmCSC|CmCSR;;;10;SCP e SC non univoci. Servono la modalità di conclusione e la soglia di riferimento.
+301;210;N_CON;CmCSC;;;10;Caratterizzazione inferiore ai valori limite CSC.
+302;220|230;N_CON;CmCSR;;230;11;Proposta SCP 230 da validare. Il monitoraggio in corso distingue SCP 220 da 230.
+303;200;N_CON;CmCSC;;;11;Indagini preliminari inferiori alle CSC.
+304;200;N_CON;CmCSC;;;11;Valori inferiori alle CSC dopo messa in sicurezza di emergenza.
+305;240;N_CON;CmCSC|CmCSR;;;11;SCP e SCC univoci. Per SC serve sapere quale soglia è stata usata.
+500;220|230|240|250|260|270|280;N_CON;CmCSR;;;11;SCP non univoco. Servono la modalità di conclusione e, a seconda del caso, il monitoraggio o il tipo di intervento.
+600;;;;;;11;Procedimento oggetto di transazione. Nessuna voce MOSAICO specifica.
+1000;240|250|260|270|280;N_CON;CmCSC|CmCSR;280;;11;SCP generico 280. Il tipo di intervento consente di affinare SCP. Per SC serve la soglia di riferimento.

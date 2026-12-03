@@ -1,0 +1,74 @@
+MASE_SUOLO;MASE_FALDA;SCP_OPTIONS;SCC_OPTIONS;PROPOSED_SCP;PROPOSED_SCC;CASE;PAGE;NOTE;REFERENCE_REVIEW;REFERENCE_ORIGIN;SOURCE_PAIR
+;;40;ATTES;;;1;24;aree individuate per le quali non è stato indicato alcuno stato di avanzamento del procedimento;0;ALLEGATO_5;
+0;0;40;ATTES;;;1;24;aree individuate per le quali non è stato indicato alcuno stato di avanzamento del procedimento;1;ALIAS_COPPIA_VUOTA;
+1;1;40;ATTES;;;1;24;Corrispondenza univoca.;0;ALLEGATO_5;
+2;2;40;ATTES;;;1;24;Corrispondenza univoca.;0;ALLEGATO_5;
+2;600;40;ATTES;;;1;24;Suolo da indagare e transazione falda. Sintesi basata sullo stato in corso meno avanzato del suolo.;0;ALLEGATO_5;
+2;1000;40;ATTES;;;1;28;Suolo da indagare e falda conclusa con certificazione. La sintesi segue lo stato in corso del suolo (40 / ATTES).;0;ANALOGIA;1000-2
+3;3;50;ATTES|P_CON;;ATTES;3;24;SCC non univoco. Proposto ATTES come stato meno avanzato da validare.;0;ALLEGATO_5;
+4;4;40|50|60;P_CON;40;;3;24;SCP non univoco. Proposto 40 come stato meno avanzato da validare.;0;ALLEGATO_5;
+4;52;NON_UNIVOCO;NON_UNIVOCO;;;4;24;La fase meno avanzata è quella del codice 4 (SCP 40, 50 o 60), associata a P_CON. L’altra matrice è contaminata (CONT). L’abbinamento può quindi risultare incoerente in MOSAICO.;0;ALLEGATO_5;
+4;62;NON_UNIVOCO;NON_UNIVOCO;;;4;24;La fase meno avanzata è quella del codice 4 (SCP 40, 50 o 60), associata a P_CON. L’altra matrice è contaminata (CONT). L’abbinamento può quindi risultare incoerente in MOSAICO.;0;ALLEGATO_5;
+4;72;NON_UNIVOCO;NON_UNIVOCO;;;4;24;La fase meno avanzata è quella del codice 4 (SCP 40, 50 o 60), associata a P_CON. L’altra matrice è contaminata (CONT). L’abbinamento può quindi risultare incoerente in MOSAICO.;0;ALLEGATO_5;
+4;300;40|50|60;P_CON;40;;3;26;SCP non univoco. Proposto 40 come stato meno avanzato da validare. Si richiede una verifica specifica per l’opzione 60.;0;ANALOGIA;300-4
+4;301;40|50|60;P_CON;40;;3;26;SCP non univoco. Proposto 40 come stato meno avanzato da validare. Si richiede una verifica specifica per l’opzione 60.;0;ANALOGIA;301-4
+4;303;40|50|60;P_CON;40;;3;27;SCP non univoco. Proposto 40 come stato meno avanzato da validare. Si richiede una verifica specifica per l’opzione 60.;0;ANALOGIA;303-4
+4;1000;40|50|60;P_CON;40;;3;28;SCP non univoco. Proposto 40 come stato meno avanzato da validare. Si richiede una verifica specifica per l’opzione 60.;0;ANALOGIA;1000-4
+51;4;NON_UNIVOCO;NON_UNIVOCO;;;4;24;La fase meno avanzata è quella del codice 4 (SCP 40, 50 o 60), associata a P_CON. L’altra matrice è contaminata (CONT). L’abbinamento può quindi risultare incoerente in MOSAICO.;0;ALLEGATO_5;
+51;72;70;CONT;;;1;24;Stati differenti per matrice. Si utilizza lo stato meno avanzato 70.;0;ALLEGATO_5;
+53;53;70;CONT;;;1;24;Corrispondenza univoca.;0;ALLEGATO_5;
+61;4;NON_UNIVOCO;NON_UNIVOCO;;;4;24;La fase meno avanzata è quella del codice 4 (SCP 40, 50 o 60), associata a P_CON. L’altra matrice è contaminata (CONT). L’abbinamento può quindi risultare incoerente in MOSAICO.;0;ALLEGATO_5;
+61;72;120;CONT;;;2;25;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+61;600;DA_DETERMINARE;DA_DETERMINARE;;;5;25;Necessario conoscere lo stato di avanzamento della falda oggetto di transazione.;0;ALLEGATO_5;
+61;1000;120;CONT;;;2;28-29;Una matrice è in corso e l’altra è conclusa. Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ANALOGIA;1000-62
+63;63;120;CONT;;;2;25;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+71;4;NON_UNIVOCO;NON_UNIVOCO;;;4;25;La fase meno avanzata è quella del codice 4 (SCP 40, 50 o 60), associata a P_CON. L’altra matrice è contaminata (CONT). L’abbinamento può quindi risultare incoerente in MOSAICO.;0;ALLEGATO_5;
+71;52;70;CONT;;;1;25;Stati differenti. Si utilizza 70: progetto presentato post AdR per falda e approvato per suolo.;0;ALLEGATO_5;
+71;62;120;CONT;;;2;25;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+71;72;120;CONT;;;2;25;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+71;73;120;CONT;;;2;25;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+71;200;DA_DETERMINARE;DA_DETERMINARE;;;5;25;Necessario conoscere lo stato del procedimento per la falda.;0;ALLEGATO_5;
+71;302;120;CONT;;;2;27;Una matrice è in corso e l’altra è conclusa. Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ANALOGIA;302-72
+71;600;DA_DETERMINARE;DA_DETERMINARE;;;5;25;Necessario conoscere lo stato della falda oggetto di transazione.;0;ALLEGATO_5;
+71;1000;120;CONT;;;2;29;Una matrice è in corso e l’altra è conclusa. Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ANALOGIA;1000-72
+73;72;120;CONT;;;2;25;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 riguarda entrambe le matrici e il 72 specifica la falda. Si richiede di verificarne l’uso congiunto.;0;ANALOGIA;71-73
+73;73;120;CONT;;;2;25;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+73;302;120;CONT;;;2;27;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 indica un progetto approvato per entrambe le matrici, mentre l’altra matrice ha un esito diverso. Si richiede di verificare la codifica della coppia prima di usare 120 / CONT.;1;ANALOGIA;302-73
+73;304;120;CONT;;;2;27-28;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 indica un progetto approvato per entrambe le matrici, mentre l’altra matrice ha un esito diverso. Si richiede di verificare la codifica della coppia prima di usare 120 / CONT.;1;ANALOGIA;304-73
+73;305;120;CONT;;;2;28;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 indica un progetto approvato per entrambe le matrici, mentre l’altra matrice ha un esito diverso. Si richiede di verificare la codifica della coppia prima di usare 120 / CONT.;1;ANALOGIA;305-73
+73;1000;120;CONT;;;2;29;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 indica un progetto approvato per entrambe le matrici, mentre l’altra matrice ha un esito diverso. Si richiede di verificare la codifica della coppia prima di usare 120 / CONT.;1;ANALOGIA;1000-73
+200;72;DA_DETERMINARE;DA_DETERMINARE;;;5;25;Serve conoscere lo stato di avanzamento del suolo antecedente al DM 471/1999 per determinare SCP e SCC.;0;ANALOGIA;71-200
+200;200;DA_DETERMINARE;DA_DETERMINARE;;;5;25;Stato non determinabile con le informazioni disponibili.;0;ALLEGATO_5;
+200;1000;DA_DETERMINARE;DA_DETERMINARE;;;5;29;Serve conoscere lo stato di avanzamento del suolo antecedente al DM 471/1999 per determinare SCP e SCC.;0;ANALOGIA;1000-200
+300;4;40|50|60;P_CON;40;;3;26;SCP non univoco. Proposto 40 come stato meno avanzato da validare. Si richiede una verifica specifica per l’opzione 60.;0;ALLEGATO_5;
+300;300;200|210|220|230|240|250|260|270|280;N_CON;;;5;26;SCP non univoco.;0;ALLEGATO_5;
+300;301;200|210|220|230|240|250|260|270|280;N_CON;;;5;26;Entrambe le matrici risultano concluse. Serve la modalità di conclusione del suolo (300) per scegliere SCP.;0;ANALOGIA;301-300
+301;4;40|50|60;P_CON;40;;3;26;SCP non univoco. Proposto 40 come stato meno avanzato da validare. Si richiede una verifica specifica per l’opzione 60.;0;ALLEGATO_5;
+301;300;200|210|220|230|240|250|260|270|280;N_CON;;;5;26;SCP non univoco.;0;ALLEGATO_5;
+301;301;210;N_CON;;;1;26;Corrispondenza univoca.;0;ALLEGATO_5;
+301;302;230|220;N_CON;230;;3;26;SCP non univoco. Proposto 230 per la conclusione dopo l’analisi di rischio senza monitoraggio in corso. Si richiede di validare la corrispondenza tra MASE 302 e SCP 230.;0;ALLEGATO_5;
+301;600;DA_DETERMINARE;DA_DETERMINARE;;;5;26-27;Necessario conoscere lo stato del procedimento per la falda oggetto di transazione.;0;ALLEGATO_5;
+302;72;120;CONT;;;2;27;Una matrice è in corso e l’altra è conclusa. Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+302;73;120;CONT;;;2;27;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 indica un progetto approvato per entrambe le matrici, mentre l’altra matrice ha un esito diverso. Si richiede di verificare la codifica della coppia prima di usare 120 / CONT.;1;ALLEGATO_5;
+302;301;230|220;N_CON;230;;3;27;SCP non univoco. Proposto 230 per la conclusione dopo l’analisi di rischio senza monitoraggio in corso. Si richiede di validare la corrispondenza tra MASE 302 e SCP 230.;0;ALLEGATO_5;
+302;302;230|220;N_CON;230;;3;27;SCP non univoco. Proposto 230 per la conclusione dopo l’analisi di rischio senza monitoraggio in corso. Si richiede di validare la corrispondenza tra MASE 302 e SCP 230.;0;ALLEGATO_5;
+303;4;40|50|60;P_CON;40;;3;27;SCP non univoco. Proposto 40 come stato meno avanzato da validare. Si richiede una verifica specifica per l’opzione 60.;0;ALLEGATO_5;
+304;73;120;CONT;;;2;27-28;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 indica un progetto approvato per entrambe le matrici, mentre l’altra matrice ha un esito diverso. Si richiede di verificare la codifica della coppia prima di usare 120 / CONT.;1;ALLEGATO_5;
+304;500;220|230|240|250|260|270|280;N_CON;;;4;28;Si richiede di distinguere la conclusione con o senza intervento e di definire il criterio di sintesi. Le opzioni considerate sono 230 e 280.;0;ALLEGATO_5;
+305;73;120;CONT;;;2;28;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 indica un progetto approvato per entrambe le matrici, mentre l’altra matrice ha un esito diverso. Si richiede di verificare la codifica della coppia prima di usare 120 / CONT.;1;ALLEGATO_5;
+500;304;220|230|240|250|260|270|280;N_CON;;;4;28;Si richiede di distinguere la conclusione con o senza intervento e di definire il criterio di sintesi. Le opzioni considerate sono 230 e 280.;0;ANALOGIA;304-500
+500;600;DA_DETERMINARE;DA_DETERMINARE;;;5;28;Necessario conoscere lo stato del procedimento per la falda oggetto di transazione.;0;ALLEGATO_5;
+600;2;40;ATTES;;;1;24;Suolo oggetto di transazione e falda da indagare. La sintesi segue lo stato in corso della falda (40 / ATTES).;0;ANALOGIA;2-600
+600;62;DA_DETERMINARE;DA_DETERMINARE;;;5;25;Serve conoscere lo stato di avanzamento del suolo oggetto di transazione per determinare SCP e SCC.;0;ANALOGIA;61-600
+600;72;DA_DETERMINARE;DA_DETERMINARE;;;5;25;Serve conoscere lo stato di avanzamento del suolo oggetto di transazione per determinare SCP e SCC.;0;ANALOGIA;71-600
+600;301;DA_DETERMINARE;DA_DETERMINARE;;;5;26-27;Serve conoscere lo stato di avanzamento del suolo oggetto di transazione per determinare SCP e SCC.;0;ANALOGIA;301-600
+600;500;DA_DETERMINARE;DA_DETERMINARE;;;5;28;Serve conoscere lo stato di avanzamento del suolo oggetto di transazione per determinare SCP e SCC.;0;ANALOGIA;500-600
+600;1000;DA_DETERMINARE;DA_DETERMINARE;;;5;29;Serve conoscere lo stato di avanzamento del suolo oggetto di transazione per determinare SCP e SCC.;0;ANALOGIA;1000-600
+1000;2;40;ATTES;;;1;28;Suolo concluso e falda da indagare. Sintesi sullo stato in corso meno avanzato della falda.;0;ALLEGATO_5;
+1000;4;40|50|60;P_CON;40;;3;28;SCP non univoco. Proposto 40 come stato meno avanzato da validare. Si richiede una verifica specifica per l’opzione 60.;0;ALLEGATO_5;
+1000;62;120;CONT;;;2;28-29;Una matrice è in corso e l’altra è conclusa. Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+1000;72;120;CONT;;;2;29;Una matrice è in corso e l’altra è conclusa. Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120.;0;ALLEGATO_5;
+1000;73;120;CONT;;;2;29;Si richiede di validare la corrispondenza tra i codici MASE delle famiglie 6 e 7 e lo SCP generico 120. Il codice 73 indica un progetto approvato per entrambe le matrici, mentre l’altra matrice ha un esito diverso. Si richiede di verificare la codifica della coppia prima di usare 120 / CONT.;1;ALLEGATO_5;
+1000;200;DA_DETERMINARE;DA_DETERMINARE;;;5;29;Stato non determinabile con le informazioni disponibili.;0;ALLEGATO_5;
+1000;600;DA_DETERMINARE;DA_DETERMINARE;;;5;29;Necessario conoscere lo stato del procedimento per la falda oggetto di transazione.;0;ALLEGATO_5;
+1000;1000;280;N_CON;;;2;29;Si richiede di validare la corrispondenza tra MASE 1000 e lo SCP generico 280.;0;ALLEGATO_5;

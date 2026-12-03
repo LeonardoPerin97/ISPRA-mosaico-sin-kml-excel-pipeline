@@ -1,0 +1,15 @@
+{
+  "source_pdf": "reference_inputs/MOSAICO_plus_relazione.pdf",
+  "source_pdf_sha256": "e527da22abb4039528bfdd21e081c86142d2380746c580afb4a7a2cd3c2a6530",
+  "single_matrix_source": "Tabella 3, pagine 10-11; assunzioni pagine 12-13",
+  "pair_source": "Allegato 5, pagine 24-29",
+  "single_matrix_code_rows": 27,
+  "ordered_numeric_pairs": 72,
+  "blank_reference_rows": 1,
+  "pair_reference_total_rows": 73,
+  "pair_rows_from_allegato_5": 49,
+  "explicit_analogy_pair_rows": 23,
+  "explicit_zero_pair_alias_rows": 1,
+  "no_inferred_symmetric_pairs": true,
+  "output_verification_command": "python tools/verifica_output.py --cartella outputs/risultati_mapping_aggiornato"
+}
