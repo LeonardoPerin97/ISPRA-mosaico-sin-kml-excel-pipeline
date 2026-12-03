@@ -110,8 +110,11 @@ class XlsxArchive:
         return {c.get('r'): c for c in self.sheet(name).findall('m:sheetData/m:row/m:c', NS)}
 
     def values(self, name: str) -> dict[str, Any]:
-        return {ref: self.cell_value(c) for ref, c in self.cells(name).items()
-                if c.find('m:v', NS) is not None or c.find('m:is', NS) is not None}
+        return {
+            ref: self.cell_value(cell)
+            for ref, cell in self.cells(name).items()
+            if len(cell) and (cell.find(M + 'v') is not None or cell.find(M + 'is') is not None)
+        }
 
     def rows(self, name: str) -> dict[int, dict[str, Any]]:
         rows: dict[int, dict[str, Any]] = {}
@@ -204,6 +207,9 @@ class TemplateSchema:
         self.start_row = starts[0]
         self.headers = {c: text(v) for c, v in self.rows[self.header_row].items()
                         if normalize_name(v) != 'nome campo rosso obbligatorio'}
+        self._columns_by_name: dict[str, list[str]] = {}
+        for column, label in self.headers.items():
+            self._columns_by_name.setdefault(normalize_name(label), []).append(column)
         self.end_row = min((range_bounds(x.get('sqref'))[3] for x in self.root.findall('m:dataValidations/m:dataValidation', NS)
                             if x.get('type') == 'textLength' and range_bounds(x.get('sqref'))[0] == col_number(self.col('Codice del procedimento'))), default=0)
         if self.end_row < self.start_row:
@@ -220,7 +226,7 @@ class TemplateSchema:
                           if text(v) in {'INSERIMENTO', 'AGGIORNAMENTO'}), 'UNKNOWN')
 
     def col(self, field: str, occurrence: int = 0) -> str:
-        matches = [c for c, label in self.headers.items() if normalize_name(label) == normalize_name(field)]
+        matches = self._columns_by_name.get(normalize_name(field), ())
         if len(matches) <= occurrence:
             raise ValueError(f'Campo template assente: {field} (occorrenza {occurrence + 1})')
         return matches[occurrence]
@@ -383,14 +389,22 @@ def write_mosaico_template(
     rows = {int(r.get('r')): r for r in sheet_data}
     id_col = schema.col('Codice del procedimento')
     for ref, cell in cells.items():
+        if not len(cell) and cell.get('t') is None:
+            continue
         c, r = split_cell(ref)
         if r >= schema.start_row and c == id_col and text(archive.cell_value(cell)):
             raise ValueError(f'Template contiene già un procedimento a {ref}: usare il modello vuoto')
-    before_formulas = {r: E.tostring(c.find('m:f', NS)) for r, c in cells.items() if c.find('m:f', NS) is not None}
+    before_formulas = {
+        ref: E.tostring(formula)
+        for ref, cell in cells.items()
+        if len(cell) and (formula := cell.find(M + 'f')) is not None
+    }
     protected_tags = ['dataValidations', 'conditionalFormatting', 'extLst', 'mergeCells', 'sheetProtection']
     controls = {tag: [E.tostring(n) for n in root.findall('m:' + tag, NS)] for tag in protected_tags}
-    # Rimuove esclusivamente valori nelle colonne di input, preservando formule e controlli.
+    # Ripulisce i valori nelle colonne di input e conserva la formattazione delle celle vuote.
     for ref, cell in cells.items():
+        if not len(cell) and cell.get('t') is None:
+            continue
         c, r = split_cell(ref)
         if schema.start_row <= r <= schema.end_row and c in schema.headers and cell.find('m:f', NS) is None:
             _set_cell_value(cell, None)
@@ -414,7 +428,11 @@ def write_mosaico_template(
                 cells[ref] = cell
             is_formula = cell.find('m:f', NS) is not None
             _set_cell_value(cell, value, formula_cache=is_formula, date1904=archive.date1904)
-    after_formulas = {r: E.tostring(c.find('m:f', NS)) for r, c in cells.items() if c.find('m:f', NS) is not None}
+    after_formulas = {
+        ref: E.tostring(formula)
+        for ref, cell in cells.items()
+        if len(cell) and (formula := cell.find(M + 'f')) is not None
+    }
     if before_formulas != after_formulas:
         raise AssertionError('Le formule sono state modificate')
     for tag in protected_tags:
@@ -424,7 +442,8 @@ def write_mosaico_template(
     output.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(template) as zin, ZipFile(output, 'w') as zout:
         for info in zin.infolist():
-            content = E.tostring(root, xml_declaration=True, encoding='UTF-8', standalone=True) if info.filename == changed_part else zin.read(info.filename)
+            content = (E.tostring(root, xml_declaration=True, encoding='UTF-8', standalone=True)
+                       if info.filename == changed_part else archive.parts[info.filename])
             zout.writestr(info, content)
     result = XlsxArchive(output)
     changed = [n for n in archive.parts if archive.parts[n] != result.parts[n]]
